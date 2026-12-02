@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Westgar Sound Company</title>
+  <meta name="description" content="Westgar Sound Company: sound editing, sound design, ADR and re-recording mixing for features, series, shorts and animation. Los Angeles.">
+  <meta property="og:title" content="Westgar Sound Company">
+  <meta property="og:description" content="Sound for picture: dialogue, design, ADR and the final mix.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://westgar.net/">
+  <meta name="theme-color" content="#232427">
+  <link rel="icon" href="/images/favicon.svg" type="image/svg+xml">
+  <script src="/content.js"></script>
+  <script>
+    /* Pick the hero style before first paint: ?hero=original|fader|scope, else the default set in content.js */
+    (function () {
+      var q = new URLSearchParams(location.search).get("hero");
+      var d = (window.WSC && window.WSC.heroStyle) || "original";
+      document.documentElement.setAttribute("data-hero", /^(original|fader|scope)$/.test(q || "") ? q : d);
+    })();
+  </script>
+  <link rel="preload" href="/fonts/fraunces-latin-variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/wsc.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/" aria-label="Westgar Sound Company home">WSC</a>
+      <nav class="nav" aria-label="Main">
+        <a href="#services" data-t="navServices">Services</a>
+        <a href="#credits" data-t="navCredits">Credits</a>
+        <a href="#clients" data-t="navClients">Clients</a>
+        <a href="#quote" class="nav-cta" data-t="navQuote">Get a quote</a>
+        <div class="lang" id="lang" hidden></div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="moon" id="moon" aria-hidden="true"><i></i><i></i><i></i></div>
+      <svg class="horizon" id="horizon" viewBox="0 0 1000 240" preserveAspectRatio="none" aria-hidden="true"></svg>
+      <div class="playhead" id="playhead" aria-hidden="true"><span class="tc" id="timecode">01:00:00:00</span></div>
+      <div class="wrap hero-inner">
+        <h1 id="hero-title" class="hero-name">Westgar<br>Sound Company</h1>
+        <div class="hero-side">
+          <p class="hero-line" data-t="heroLine"></p>
+          <div class="hero-actions">
+            <a class="btn btn-solid" href="#quote" data-t="heroQuote">Request a quote</a>
+            <a class="btn" href="#credits" data-t="heroCredits">See credits</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="block wrap" aria-labelledby="services-title">
+      <h2 id="services-title" class="block-title" data-t="servicesTitle">Services</h2>
+      <ul class="services" id="services-list"></ul>
+    </section>
+
+    <section id="reel" class="block wrap" aria-labelledby="reel-title" hidden>
+      <h2 id="reel-title" class="block-title" data-t="reelTitle">Reel</h2>
+      <div class="reel" id="reel-frame"></div>
+    </section>
+
+    <section id="credits" class="block wrap" aria-labelledby="credits-title">
+      <div class="block-head">
+        <h2 id="credits-title" class="block-title" data-t="creditsTitle">Credits</h2>
+        <p class="block-intro" data-t="creditsIntro"></p>
+      </div>
+      <ul class="featured" id="featured"></ul>
+      <h3 class="sub-title" data-t="creditsAll">All credits</h3>
+      <div class="credits-wrap">
+        <table class="credits">
+          <thead><tr><th scope="col" data-t="colYear">Year</th><th scope="col" data-t="colTitle">Title</th><th scope="col" data-t="colFormat">Format</th><th scope="col" data-t="colRole">Role</th></tr></thead>
+          <tbody id="credits-body"></tbody>
+        </table>
+      </div>
+      <button class="btn more" type="button" id="credits-more" aria-controls="credits-body" aria-expanded="false"></button>
+    </section>
+
+    <section id="clients" class="block wrap" aria-labelledby="clients-title">
+      <h2 id="clients-title" class="block-title" data-t="clientsTitle">Clients</h2>
+      <ul class="clients" id="clients-list"></ul>
+    </section>
+
+    <section id="quote" class="block wrap" aria-labelledby="quote-title">
+      <div class="block-head">
+        <h2 id="quote-title" class="block-title" data-t="quoteTitle">Get a quote</h2>
+        <p class="block-intro" data-t="quoteIntro"></p>
+      </div>
+      <form class="form" id="form-quote" novalidate>
+        <p class="form-error" role="alert" hidden></p>
+        <div class="grid">
+          <label class="field"><span data-t="fName"></span><input name="name" autocomplete="name" required></label>
+          <label class="field"><span data-t="fEmail"></span><input name="email" type="email" autocomplete="email" required></label>
+          <label class="field"><span data-t="fCompany" data-optional></span><input name="company" autocomplete="organization"></label>
+          <label class="field"><span data-t="fProject"></span><input name="project" required></label>
+          <label class="field"><span data-t="fFormat"></span><select name="format" id="format-select" required></select></label>
+          <label class="field"><span data-t="fRuntime"></span><input name="runtime" required data-ph="fRuntimeHint"></label>
+          <fieldset class="field field-wide checks" id="services-field">
+            <legend data-t="fServices">Services needed</legend>
+            <div class="check-grid" id="service-checks"></div>
+          </fieldset>
+          <label class="field"><span data-t="fLock" data-optional></span><input name="lock"></label>
+          <label class="field"><span data-t="fDelivery"></span><input name="delivery" required></label>
+          <label class="field"><span data-t="fSpecs" data-optional></span><input name="specs" data-ph="fSpecsHint"></label>
+          <label class="field"><span data-t="fBudget" data-optional></span><input name="budget"></label>
+          <label class="field field-wide"><span data-t="fNotes" data-optional></span><textarea name="notes" rows="4"></textarea></label>
+        </div>
+        <div class="form-foot">
+          <button class="btn btn-solid" type="submit" data-t="sendQuote">Write the quote email</button>
+          <p class="sent" hidden></p>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot-inner">
+      <p><span data-t="footerDivision">Westgar Sound Company is a division of</span> <a href="https://westgar.net" class="westgar-link"><img src="/images/westgar-wordmark.svg" alt="Westgar" width="73" height="18"></a></p>
+      <p>© <span id="year">2026</span> Westgar Sound Company. <span data-t="footerRights">All rights reserved.</span> <a id="foot-email" href="mailto:sound@westgar.net">sound@westgar.net</a></p>
+    </div>
+  </footer>
+
+  <script src="/wsc.js"></script>
+</body>
+</html>
