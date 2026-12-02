@@ -4,7 +4,7 @@
   All text for westgarsoundcompany.com lives here. Edit, save, push.
 
   Credits:
-    featured - shown large with posters (images in westgarsoundcompany/images/posters/)
+    featured - shown large with posters (images in images/posters/)
     list     - every credit, newest first. The first `creditsShown` rows show
                until a visitor clicks "Show all".
   Clients: names shown as text.
