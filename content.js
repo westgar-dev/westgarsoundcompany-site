@@ -20,7 +20,7 @@ window.WSC = {
   languages: ["en"],
 
   // TODO: create this address (or an alias) in Google Workspace before launch
-  email: "sound@westgar.net",
+  email: "jestrada@westgar.net",
 
   reel: null,
 
