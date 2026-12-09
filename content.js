@@ -35,7 +35,8 @@ window.WSC = {
     { title: "Mendocino", year: 2026, format: "Feature", role: "Supervising Sound Editor, Re-Recording Mixer",
       poster: "/images/posters/mendocino.jpg" },
     { title: "Contact Tracing", year: 2025, format: "Feature", role: "Supervising Sound Editor, Re-Recording Mixer",
-      poster: "/images/posters/contact-tracing.jpg" },
+      poster: "/images/posters/contact-tracing.jpg",
+      laurels: ["/images/laurel-ct-awareness-best-acting-ensemble.png", "/images/laurel-ct-culver-city-best-feature-screenplay.png", "/images/laurel-ct-indiewood-best-actress.png", "/images/laurel-ct-dciff-official-selection.png", "/images/laurel-ct-love-and-hope-official-selection.png"] },
     { title: "Love and Communication", year: 2022, format: "Feature", role: "Supervising Sound Editor, Re-Recording Mixer",
       poster: "/images/posters/love-and-communication.jpg" }
   ],

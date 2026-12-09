@@ -176,7 +176,7 @@ html[data-hero="scope"] .feat-title { font-size: 26px; line-height: 1.1; }
 .feat-title { margin: 16px 0 2px; font-family: var(--display); font-weight: 400; font-size: 32px; line-height: 1; letter-spacing: 0.02em; text-transform: uppercase; }
 .feat-meta { margin: 0; color: var(--dim); font-size: 14px; }
 .feat-role { margin: 6px 0 0; color: var(--muted); font-size: 15px; }
-.laurels { display: flex; gap: 10px; margin-top: 12px; }
+.laurels { display: flex; flex-wrap: wrap; gap: 8px 10px; margin-top: 12px; }
 .laurels img { height: 40px; width: auto; filter: brightness(0) invert(0.88); opacity: .9; }
 
 /* Credits table */
