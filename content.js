@@ -146,7 +146,8 @@ window.WSC = {
       mailSubject: "Quote request",
 
       footerDivision: "Westgar Sound Company is a division of",
-      footerRights: "All rights reserved."
+      footerRights: "All rights reserved.",
+      footerAccess: "Accessibility"
     }
   }
 };
