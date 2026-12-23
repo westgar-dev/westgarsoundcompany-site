@@ -273,7 +273,7 @@
       li.appendChild(el("p", "feat-role", c.role));
       if (c.laurels && c.laurels.length) {
         var lw = el("div", "laurels");
-        c.laurels.forEach(function (src) { var l = el("img"); l.src = src; l.alt = ""; l.loading = "lazy"; lw.appendChild(l); });
+        c.laurels.forEach(function (x) { var l = el("img"); l.src = x.src || x; l.alt = x.alt || ""; l.loading = "lazy"; lw.appendChild(l); });
         li.appendChild(lw);
       }
       ul.appendChild(li);

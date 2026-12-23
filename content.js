@@ -31,12 +31,12 @@ window.WSC = {
   featured: [
     { title: "Driver Ed", year: 2026, format: "Feature", role: "Supervising Sound Editor, Re-Recording Mixer, Dialogue Editor",
       poster: "/images/posters/driver-ed.jpg",
-      laurels: ["/images/laurel-pittsburgh.png", "/images/laurel-fantasy.png"] },
+      laurels: [{ src: "/images/laurel-pittsburgh.png", alt: "Best Picture Winner, The Pittsburgh Moving Picture Festival: Thriller Picture Show 2026" }, { src: "/images/laurel-fantasy.png", alt: "Winner, Best Feature Film, Fantasy/Sci-Fi Film & Screenplay Festival 2026" }] },
     { title: "Mendocino", year: 2026, format: "Feature", role: "Supervising Sound Editor, Re-Recording Mixer",
       poster: "/images/posters/mendocino.jpg" },
     { title: "Contact Tracing", year: 2025, format: "Feature", role: "Supervising Sound Editor, Re-Recording Mixer",
       poster: "/images/posters/contact-tracing.jpg",
-      laurels: ["/images/laurel-ct-awareness-best-acting-ensemble.png", "/images/laurel-ct-culver-city-best-feature-screenplay.png", "/images/laurel-ct-indiewood-best-actress.png", "/images/laurel-ct-dciff-official-selection.png", "/images/laurel-ct-love-and-hope-official-selection.png"] },
+      laurels: [{ src: "/images/laurel-ct-awareness-best-acting-ensemble.png", alt: "Best Acting Ensemble, Awareness Film Festival 2025" }, { src: "/images/laurel-ct-culver-city-best-feature-screenplay.png", alt: "Best Feature Screenplay, Culver City Film Festival 2025" }, { src: "/images/laurel-ct-indiewood-best-actress.png", alt: "Best Actress, Indiewood Film Festival Hollywood 2026" }, { src: "/images/laurel-ct-dciff-official-selection.png", alt: "Official Selection, DC Independent Film Festival 2026" }, { src: "/images/laurel-ct-love-and-hope-official-selection.png", alt: "Official Selection, Love & Hope International Film Festival, Barcelona 2026" }] },
     { title: "Love and Communication", year: 2022, format: "Feature", role: "Supervising Sound Editor, Re-Recording Mixer",
       poster: "/images/posters/love-and-communication.jpg" }
   ],
